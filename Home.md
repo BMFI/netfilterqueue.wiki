@@ -21,13 +21,15 @@ The thing I wanted to talk about was kali 2021 and persons with py 2.7 and py3.9
 so you can download the compressed tar file of python3.6.13 to your Desktop unzip it there.
 So: 
 
-$ cd Python-3.6.13
+kali$ cd Desktop
 
-$ Python3.6.13$ ls
+kali/Desktop$ cd Python-3.6.13
+
+kali/Desktop/Python3.6.13$ ls
 
 look for the configure
 
-$ sudo ./configure --enable-optimizations
+kali/Desktop/Python3.6.13$ sudo ./configure --enable-optimizations
 
 let it run type y for yes
 
@@ -37,18 +39,19 @@ Don't make install. It will mess most everyone up.
 Now you should have three versions of python installed side by side assuming you started with py2.7 and py3.9
 or whatever two versions you may or may not have had to start with.
 Check versions:
+kali/Desktop/Python3.6.13$ cd
 
-$ python
+kali$ python
 
-$ quit()
+kali$ quit()
 
-$ python3
+kali$ python3
  
-$ quit()
+kali$ quit()
 
-$ python3.6
+kali$ python3.6
 
-$ quit()
+kali$ quit()
 
 $ python3.9
 
