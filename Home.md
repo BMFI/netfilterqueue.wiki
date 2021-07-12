@@ -37,13 +37,22 @@ Don't make install. It will mess most everyone up.
 Now you should have three versions of python installed side by side assuming you started with py2.7 and py3.9
 or whatever two versions you may or may not have had to start with.
 Check versions:
+
 $ python
+
 $ quit()
-$ python3 
+
+$ python3
+ 
 $ quit()
+
 $ python3.6
+
 $ quit()
+
 $ python3.9
+
 $ quit()
+
 I hope some of the information here helps with your research and problems if any?
 
