@@ -7,11 +7,14 @@ I noticed a lot of persons having difficulty with netfilterqueue. A good place t
 2. https://stackoverflow.com/search?q=netfilterqueue&s=cb3e5aa4-bcdc-42a2-af2a-4396d0f39d90
 
 installing it = https://github.com/kti/python-netfilterqueue :                       
-Debian or Ubuntu
+Debian or Ubuntu:
+
 apt-get install build-essential python-dev libnetfilter-queue-dev
 
 git clone git@github.com:kti/python-netfilterqueue.git
+
 cd python-netfilterqueue
+
 python setup.py install
 
 The thing I wanted to talk about was kali 2021 and persons with py 2.7 and py3.9 on their system.
