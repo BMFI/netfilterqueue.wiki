@@ -20,12 +20,19 @@ python setup.py install
 The thing I wanted to talk about was kali 2021 and persons with py 2.7 and py3.9 on their system.
 so you can download the compressed tar file of python3.6.13 to your Desktop unzip it there.
 So: 
+
 $ cd Python-3.6.13
+
 Python3.6.13$ ls
-look for the configure.
+
+look for the configure
+
 sudo ./configure --enable-optimizations
+
 let it run type y for yes
+
 $ sudo make altinstall
+
 Don't make install. It will mess most everyone up.
 Now you should have three versions of python installed side by side assuming you started with py2.7 and py3.9
 or whatever two versions you may or may not have had to start with.
@@ -37,6 +44,6 @@ $ quit()
 $ python3.6
 $ quit()
 $ python3.9
-$ quit
+$ quit()
 I hope some of the information here helps with your research and problems if any?
 
