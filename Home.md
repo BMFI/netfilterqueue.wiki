@@ -23,11 +23,11 @@ So:
 
 $ cd Python-3.6.13
 
-Python3.6.13$ ls
+$ Python3.6.13$ ls
 
 look for the configure
 
-sudo ./configure --enable-optimizations
+$ sudo ./configure --enable-optimizations
 
 let it run type y for yes
 
