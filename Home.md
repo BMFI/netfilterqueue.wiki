@@ -11,7 +11,7 @@ Debian or Ubuntu:
 
 apt-get install build-essential python-dev libnetfilter-queue-dev
 
-git clone git@github.com:kti/python-netfilterqueue.git
+git clone https://github.com/kti/python-netfilterqueue.git
 
 cd python-netfilterqueue
 
