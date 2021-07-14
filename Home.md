@@ -17,7 +17,7 @@ cd python-netfilterqueue
 
 python setup.py install
 
-The thing I wanted to talk about was kali 2021 and persons with py 2.7 and py3.9 on their system.
+The thing I wanted to talk about was kali 2021 and persons with py 2.7 and py3.9 on their system. Security and sha ckecksum are on you. I am not your security enforcer here, so be warned.
 so you can download the compressed tar file of python3.6.13 to your Desktop unzip it there.
 So: 
 
