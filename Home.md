@@ -1,3 +1,6 @@
+Josh from netfilterqueue e-mailed me and said they fixed Netfilterqueue for py3.9 and it will be on " pypi shortly ".
+That being said, deprecates this wiki, but find it useful to add another version of python (3.6) or maybe (3.4) altinstall 
+alongside py3.9(2.7)
 Welcome to the netfilterqueue wiki! netfilterqueue, for now, does not work with py3.7,3.8, 3.9, but it works with py3.6
 
 I noticed a lot of persons having difficulty with netfilterqueue. A good place to do some research is:
