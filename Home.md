@@ -22,6 +22,7 @@ python setup.py install
 
 BMFI said, "Python has changed a bit since netfilterqueue produced the above instructions. As of 01/21/22 these changes for:
 git clone https://github.com/kti/python-netfilterqueue.git For example,
+apt-get install build-essential python-dev libnetfilter-queue-dev
 Package python-dev is not available but is referred to by another package.
 This may mean that the package is missing, has been obsoleted, or
 is only available from another source
