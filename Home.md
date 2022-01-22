@@ -28,7 +28,9 @@ This may mean that the package is missing, has been obsoleted, or
 is only available from another source
 However, the following packages replace it:
   python2 python2-dev python-dev-is-python3.
+
 I was installing in win10 cmd kali on windows, so I have every version of py installed on the machine with py2.7 on the path. So, I next ran:
+
 sudo git clone https://github.com/kti/python-netfilterqueue.git
 Cloning into 'python-netfilterqueue'...
 remote: Enumerating objects: 429, done.
@@ -38,8 +40,8 @@ remote: Total 429 (delta 93), reused 108 (delta 40), pack-reused 261
 Receiving objects: 100% (429/429), 490.11 KiB | 2.75 MiB/s, done.
 Resolving deltas: 100% (266/266), done. "
 
-The thing I wanted to talk about was kali 2021 and persons with py 2.7 and py3.9 on their system. Security and sha ckecksum are on you. I am not your security enforcer here, so be warned.
-so you can download the compressed tar file of python3.6.13 to your Desktop unzip it there.
+ BMFI said, "The thing I wanted to talk about was kali 2021 and persons with py 2.7 and py3.9 on their system. Security and sha ckecksum are on you. I am not your security enforcer here, so be warned. Perhaps netfilterqueue
+may work better for you with an altinstall of py3.6 and running it or the program or package you create with netfilterqueue with py 3.6. So you can download the compressed tar file of python3.6.13 to your Desktop unzip it there.
 So: 
 
 kali$ cd Desktop
@@ -78,5 +80,5 @@ $ python3.9
 
 $ quit()
 
-I hope some of the information here helps with your research and problems if any?
+I hope some of the information here helps with your research and problems if any?"
 
