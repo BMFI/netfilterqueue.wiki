@@ -1,6 +1,8 @@
-Josh from netfilterqueue e-mailed me and said they fixed Netfilterqueue for py3.9 and it will be on " pypi shortly ".
-That being said, deprecates this wiki, but find it useful to add another version of python (3.6) or maybe (3.4) altinstall 
-alongside py3.9(2.7)
+Welcome to the netfilterqueue wiki! netfilterqueue, for now, does not work with py3.7,3.8, 3.9, but it works with py3.6
+
+As of 01/21/22, BMFI Tried to use the pip install code on pypi.org by copying and pasting and netfilterqueue is still throwing errors. But the instruction on this page are the instructions from: 
+https://github.com/kti/python-netfilterqueue. NetfilterQueue may run with an altinstall of py3.6 if you have upgraded to py3.9(2.7) if you are still having difficulty with the module.
+
 Welcome to the netfilterqueue wiki! netfilterqueue, for now, does not work with py3.7,3.8, 3.9, but it works with py3.6
 
 I noticed a lot of persons having difficulty with netfilterqueue. A good place to do some research is:
@@ -19,6 +21,23 @@ git clone https://github.com/kti/python-netfilterqueue.git
 cd python-netfilterqueue
 
 python setup.py install
+
+BMFI said, "Python has changed a bit since netfilterqueue produced the above instructions. As of 01/21/22 these changes for:
+git clone https://github.com/kti/python-netfilterqueue.git For example,
+Package python-dev is not available but is referred to by another package.
+This may mean that the package is missing, has been obsoleted, or
+is only available from another source
+However, the following packages replace it:
+  python2 python2-dev python-dev-is-python3.
+I was installing in win10 cmd kali on windows, so I have every version of py installed on the machine with py2.7 on the path. So, I next ran:
+sudo git clone https://github.com/kti/python-netfilterqueue.git
+Cloning into 'python-netfilterqueue'...
+remote: Enumerating objects: 429, done.
+remote: Counting objects: 100% (168/168), done.
+remote: Compressing objects: 100% (121/121), done.
+remote: Total 429 (delta 93), reused 108 (delta 40), pack-reused 261
+Receiving objects: 100% (429/429), 490.11 KiB | 2.75 MiB/s, done.
+Resolving deltas: 100% (266/266), done. "
 
 The thing I wanted to talk about was kali 2021 and persons with py 2.7 and py3.9 on their system. Security and sha ckecksum are on you. I am not your security enforcer here, so be warned.
 so you can download the compressed tar file of python3.6.13 to your Desktop unzip it there.
