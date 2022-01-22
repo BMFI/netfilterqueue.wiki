@@ -1,7 +1,6 @@
 Welcome to the netfilterqueue wiki! netfilterqueue, for now, does not work with py3.7,3.8, 3.9, but it works with py3.6
 
-As of 01/21/22, BMFI Tried to use the pip install code on pypi.org by copying and pasting and netfilterqueue is still throwing errors. But the instruction on this page are the instructions from: 
-https://github.com/kti/python-netfilterqueue. NetfilterQueue may run with an altinstall of py3.6 if you have upgraded to py3.9(2.7) if you are still having difficulty with the module.
+As of 01/21/22, BMFI Tried to use the pip install code on pypi.org by copying and pasting and netfilterqueue is still throwing errors. NetfilterQueue may run with an altinstall of py3.6 if you have upgraded to py3.9(2.7) if you are still having difficulty with the module.
 
 I noticed a lot of persons having difficulty with netfilterqueue. A good place to do some research is:
 
