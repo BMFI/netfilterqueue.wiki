@@ -79,5 +79,8 @@ $ python3.9
 
 $ quit()
 
-I hope some of the information here helps with your research and problems if any?"
+I hope some of the information here helps with your research and problems if any?
+
+Here is a link for py3.6 if you decide to do the alt install alongside py3.9(2.7):
+https://www.python.org/downloads/release/python-360/
 
